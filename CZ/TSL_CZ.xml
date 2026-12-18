@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><TrustServiceStatusList xmlns="http://uri.etsi.org/02231/v2#" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://uri.etsi.org/02231/v2/additionaltypes#" xmlns:ns4="http://uri.etsi.org/01903/v1.3.2#" xmlns:ns5="http://uri.etsi.org/TrstSvc/SvcInfoExt/eSigDir-1999-93-EC-TrustedList/#" xmlns:ns6="http://uri.etsi.org/01903/v1.4.1#" Id="TSL_CZ" TSLTag="http://uri.etsi.org/19612/TSLTag">
     <SchemeInformation>
         <TSLVersionIdentifier>6</TSLVersionIdentifier>
-        <TSLSequenceNumber>183</TSLSequenceNumber>
+        <TSLSequenceNumber>185</TSLSequenceNumber>
         <TSLType>http://uri.etsi.org/TrstSvc/TrustedList/TSLType/EUgeneric</TSLType>
         <SchemeOperatorName>
             <Name xml:lang="en">Digital and Information Agency</Name>
@@ -103,9 +103,9 @@
                 </AdditionalInformation>
             </OtherTSLPointer>
         </PointersToOtherTSL>
-        <ListIssueDateTime>2026-11-27T15:00:00Z</ListIssueDateTime>
+        <ListIssueDateTime>2026-12-14T13:30:00Z</ListIssueDateTime>
         <NextUpdate>
-            <dateTime>2027-05-25T14:00:00Z</dateTime>
+            <dateTime>2027-06-12T10:30:00Z</dateTime>
         </NextUpdate>
         <DistributionPoints>
             <URI>https://tsl.gov.cz/publ/TSL_CZ.xtsl</URI>
@@ -3452,6 +3452,53 @@
                         </ServiceDigitalIdentity>
                         <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
                         <StatusStartingTime>2026-05-21T22:00:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/CA/QC</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(555) I.CA - issuing qualified certificates for website authentication</Name>
+                            <Name xml:lang="cs">(555) I.CA - vydávání kvalifikovaných certifikátů pro autentizaci internetových stránek</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>CN=I.CA QCA1/RSA v2 10/2026, OID.2.5.4.97=NTRCZ-26439395, O="První certifikační autorita, a.s.", C=CZ</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>d6zLzuIguEmlVcQXaCTENVMIwfs=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-14T13:30:00Z</StatusStartingTime>
+                        <ServiceInformationExtensions>
+                            <Extension Critical="false">
+                                <AdditionalServiceInformation>
+                                    <URI xml:lang="en">http://uri.etsi.org/TrstSvc/TrustedList/SvcInfoExt/ForWebSiteAuthentication</URI>
+                                </AdditionalServiceInformation>
+                            </Extension>
+                            <Extension Critical="false">
+                                <ns5:Qualifications>
+                                    <ns5:QualificationElement>
+                                        <ns5:Qualifiers>
+                                            <ns5:Qualifier uri="http://uri.etsi.org/TrstSvc/TrustedList/SvcInfoExt/QCQSCDStatusAsInCert"/>
+                                        </ns5:Qualifiers>
+                                        <ns5:CriteriaList assert="atLeastOne">
+                                            <ns5:PolicySet>
+                                                <ns5:PolicyIdentifier>
+                                                    <ns4:Identifier>1.3.6.1.4.1.23624.10.1.200.1.0</ns4:Identifier>
+                                                    <ns4:Description/>
+                                                </ns5:PolicyIdentifier>
+                                            </ns5:PolicySet>
+                                            <ns5:Description/>
+                                        </ns5:CriteriaList>
+                                    </ns5:QualificationElement>
+                                </ns5:Qualifications>
+                            </Extension>
+                        </ServiceInformationExtensions>
                     </ServiceInformation>
                 </TSPService>
             </TSPServices>
@@ -21176,6 +21223,436 @@
                         <StatusStartingTime>2026-05-21T22:00:00Z</StatusStartingTime>
                     </ServiceInformation>
                 </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/QESValidation/Q</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">NCA QVerify (serial number of the certificate: 27921/0x6D11)</Name>
+                            <Name xml:lang="cs">NCA QVerify (sériové číslo certifikátu: 27921/0x6D11)</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>MIII9zCCByugAwIBAgICbREwQQYJKoZIhvcNAQEKMDSgDzANBglghkgBZQMEAgEFAKEcMBoGCSqGSIb3DQEBCDANBglghkgBZQMEAgEFAKIDAgEgMIGHMR8wHQYDVQQDDBZOQ0EgU3ViQ0ExL1JTQSAxMC8yMDIzMT4wPAYDVQQKDDVTcHLDoXZhIHN0w6F0bsOtY2ggc2x1xb5lYiB2eXR2w6HFmWVqw61jw61jaCBkxa92xJtydTEXMBUGA1UEYQwOTlRSQ1otMTkxMjIwNjMxCzAJBgNVBAYTAkNaMB4XDTI2MTEyNzEzMDYyMVoXDTI5MTEyNjEzMDYyMVowfDEUMBIGA1UEAwwLTkNBIFFWZXJpZnkxPjA8BgNVBAoMNVNwcsOhdmEgc3TDoXRuw61jaCBzbHXFvmViIHZ5dHbDocWZZWrDrWPDrWNoIGTFr3bEm3J1MRcwFQYDVQRhDA5OVFJDWi0xOTEyMjA2MzELMAkGA1UEBhMCQ1owggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQCOb0GfiZorqNU3P3sj0ZxW/oPyDZacTP8bOkNp8jbC8EIPHnvyxiBGrpd6iw3hDSV//iD8mU/L8KIn7PaiJDnbDlJnQGuRFxljnAbFIpjm+6tpfc1oW7pjZgLyoe13i770u20eq0gr63V2L6+dOWlkNfnl1WOBEPc9hFI5TtMpBZM4DV2wVcXUhF2p2kPdb1lJa/N4JLhKv/+0QV0bZrHyRDNsrqac5m7+qRSbfraU1dnrJ1+bq5QCJ4Jjjsrx7tzEd9DISSDDpS2m2xcl4gMRN8dfBgFmRvyVHfu1EikUtPnHnqhjsfmp8PXij/ciAPNj//SEQ9JRfRNPdaWNKRI3Vb5/iykTUhIv5myoirvWmsBTeI7ubcEgOfEAGkNeBeaQz2pghre1gN7NGDCReZKFnngUuwn8g0Rdh/9Ns0tUsdaoixJ8O3kqX6zNnMz+KEabj4c4agsTFGwKdIqFx6G6o+F6vidXpWVrKRMCx4xnfdmLEOnrrRqjaYOVan14Yzuwon00iM+oinjogW9BSg/kUBQUN5XWK/LfY25KruUzd8OwlTfvF1UBuo6dihrggeylmF+vQVKJPKMxXrnMMSZALo7h1T+pq+0vqz6IUjnp70gCXHh/TtWvLWL2EDoe7AhuB76uPQPxVGdaraxFuT1mWvTOjj9O58TF+frBJi1bDwIDAQABo4IDjTCCA4kwggEvBgNVHSAEggEmMIIBIjCCARMGDCqBS4mPjw8KAR8BADCCAQEwKQYIKwYBBQUHAgEWHWh0dHBzOi8vd3d3Lm5hcm9kbmktY2EuZ292LmN6MIHTBggrBgEFBQcCAjCBxhqBw1RlbnRvIGt2YWxpZmlrb3ZhbnkgY2VydGlmaWthdCBwcm8gZWxla3Ryb25pY2tvdSBwZWNldCBieWwgdnlkYW4gdiBzb3VsYWR1IHMgbmFyaXplbmltIEVVIGMuIDkxMC8yMDE0LlRoaXMgaXMgYSBxdWFsaWZpZWQgY2VydGlmaWNhdGUgZm9yIGVsZWN0cm9uaWMgc2VhbCBhY2NvcmRpbmcgdG8gUmVndWxhdGlvbiAoRVUpIE5vIDkxMC8yMDE0LjAJBgcEAIvsQAEDMIGlBggrBgEFBQcBAwSBmDCBlTAIBgYEAI5GAQEwCAYGBACORgEEMGoGBgQAjkYBBTBgMC4WKGh0dHBzOi8vd3d3Lm5hcm9kbmktY2EuZ292LmN6L3Bkc19jcy5wZGYTAmNzMC4WKGh0dHBzOi8vd3d3Lm5hcm9kbmktY2EuZ292LmN6L3Bkc19lbi5wZGYTAmVuMBMGBgQAjkYBBjAJBgcEAI5GAQYCMIGzBgNVHR8EgaswgagwNqA0oDKGMGh0dHA6Ly9jcmxkcDEubmFyb2RuaS1jYS5nb3YuY3ovc3ViMUNBMjNfcnNhLmNybDA2oDSgMoYwaHR0cDovL2NybGRwMi5uYXJvZG5pLWNhLmdvdi5jei9zdWIxQ0EyM19yc2EuY3JsMDagNKAyhjBodHRwOi8vY3JsZHAzLm5hcm9kbmktY2EuZ292LmN6L3N1YjFDQTIzX3JzYS5jcmwwgYUGCCsGAQUFBwEBBHkwdzA9BggrBgEFBQcwAoYxaHR0cDovL2NhY2VydHMubmFyb2RuaS1jYS5nb3YuY3ovc3ViMUNBMjNfcnNhLmNlcjA2BggrBgEFBQcwAYYqaHR0cDovL29jc3AubmFyb2RuaS1jYS5nb3YuY3ovc3ViMUNBMjNfcnNhMAkGA1UdEwQCMAAwDgYDVR0PAQH/BAQDAgbAMBMGA1UdJQQMMAoGCCsGAQUFBwMEMB0GA1UdDgQWBBRNjz0RdeW4acoUJef0b2wBC9MXDjAfBgNVHSMEGDAWgBRtx4Qgb6GUj+jQwiY5CEDQoxwiOTBBBgkqhkiG9w0BAQowNKAPMA0GCWCGSAFlAwQCAQUAoRwwGgYJKoZIhvcNAQEIMA0GCWCGSAFlAwQCAQUAogMCASADggGBAIdOPwT+po1KSZQZvBCxhut2CwhT5ghup5xTkpB5g2TAMMVhobA2DrT8PvAm4w9TzqvPaSTCr6Xht7/kD4nQ5I+bL5uSjyqwvq5cr1m1Vb9OFcZhNpfsShGFqwXBnDvLsmqpS50FbxYaa3SRjsFpocdw4tqBeKDi3xQna6xGr93aO14xdXADAAZ07bQvBOmaQLxRx379uEFe0hMhS9FyROHassIzL5LWW/XDg/jg1fVUkWvrkHvn/nWJWaFunTAuwrG9WbluS57fv8GM7TtFZXimHmbsrM/jYGrHZAyvNg541dVSSFpdhqEPKo8JNoOm6RZYL7CsE9eCqavxB38Jj76BOGC9zxDeacby508N1ziv8JEJvMnNRllA4OUt2DlvUWUeA8+QuQlmRxDoVzYtGgfWMQ4TlIbwUDt7W2FCU1eDOE2oIAsFL3hwwn9Q0wWDLmKc2YlfQmFqzWPGRTmqjnHPRQS6K5HM44GXs7vm3NoXnhBW/CSIV6OcRtmRbL4GHg==</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>C=CZ, OID.2.5.4.97=NTRCZ-19122063, O=Správa státních služeb vytvářejících důvěru, CN=NCA QVerify</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>TY89EXXluGnKFCXn9G9sAQvTFw4=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                        <ServiceInformationExtensions>
+                            <Extension Critical="false">
+                                <AdditionalServiceInformation>
+                                    <URI xml:lang="en">http://uri.etsi.org/TrstSvc/TrustedList/SvcInfoExt/ForeSignatures</URI>
+                                </AdditionalServiceInformation>
+                            </Extension>
+                            <Extension Critical="false">
+                                <AdditionalServiceInformation>
+                                    <URI xml:lang="en">http://uri.etsi.org/TrstSvc/TrustedList/SvcInfoExt/ForeSeals</URI>
+                                </AdditionalServiceInformation>
+                            </Extension>
+                        </ServiceInformationExtensions>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(536) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0031 10/2026</Name>
+                            <Name xml:lang="cs">(536) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0031 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0031 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>V2qj3spo4Uk+sax3mY4MXX/fV8Y=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(537) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0032 10/2026</Name>
+                            <Name xml:lang="cs">(537) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0032 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0032 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>t//YKEgHFb+vHqxeoGg0hjxPLaI=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(538) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0201 10/2026</Name>
+                            <Name xml:lang="cs">(538) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0201 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0201 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>Yb+E0pbrST3YMC5stkuN1tbirLk=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(539) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0202 10/2026</Name>
+                            <Name xml:lang="cs">(539) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0202 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0202 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>YDS9yMHxj8lEmDOetfnhq+ov5sw=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(540) SSSVD TSU - issuing qualified time stamping -  SSSVD TSU0061 10/2026</Name>
+                            <Name xml:lang="cs">(540) SSSVD TSU - vydávání kvalifikovaných časových razítek -  SSSVD TSU0061 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0061 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>WRCL/pYLEJACqycLzjqsOBKApSw=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(541) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0062 10/2026</Name>
+                            <Name xml:lang="cs">(541) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0062 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0062 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>QCYCdnq7qEa9P3YCePCpIl/XkWI=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(542) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0071 10/2026</Name>
+                            <Name xml:lang="cs">(542) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0071 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0071 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>7w4EKWT4/jfp29ZWVga6J02aNe8=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(543) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0072 10/2026</Name>
+                            <Name xml:lang="cs">(543) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0072 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>MIIIcDCCBqSgAwIBAgICa3cwQQYJKoZIhvcNAQEKMDSgDzANBglghkgBZQMEAgEFAKEcMBoGCSqGSIb3DQEBCDANBglghkgBZQMEAgEFAKIDAgEgMIGHMR8wHQYDVQQDDBZOQ0EgU3ViQ0ExL1JTQSAxMC8yMDIzMT4wPAYDVQQKDDVTcHLDoXZhIHN0w6F0bsOtY2ggc2x1xb5lYiB2eXR2w6HFmWVqw61jw61jaCBkxa92xJtydTEXMBUGA1UEYQwOTlRSQ1otMTkxMjIwNjMxCzAJBgNVBAYTAkNaMB4XDTI2MTAyOTExMzIyOVoXDTMyMTAyNzExMzIyOVowgYYxHjAcBgNVBAMMFVNTU1ZEIFRTVTAwNzIgMTAvMjAyNjE+MDwGA1UECgw1U3Byw6F2YSBzdMOhdG7DrWNoIHNsdcW+ZWIgdnl0dsOhxZllasOtY8OtY2ggZMWvdsSbcnUxCzAJBgNVBAYTAkNaMRcwFQYDVQRhDA5OVFJDWi0xOTEyMjA2MzCCAaIwDQYJKoZIhvcNAQEBBQADggGPADCCAYoCggGBAKzRIycVYo14jzgkRULboVdNQ1Ddk2ilb1HMUBPpii3C0Fo32RycE0S7lxHroFKPdFu5YD3c7hoqE80vHpmqoeynFWANBwgz/j6qGe3CJEi0zIq10bAj+Njh9AckN3Gwn5v/kKWmIi8KoHT0uYbb+xEUHkn5AmxzbT5EBxhzqgD2lK68c8AwHNVpA5zlqNsjgdv2wjKHsZwfRnwl6GAPKYsB8ujyjeBfZlDa766u+FUZpmqmDZv5SJlQTa5VB4OPaAyG8yQHKlSbSczSZ3h70D9+5NH/ij+rN08N9j/mTb917s1KNIMwtaB+x+nttmcRnXWJMRbylo5MO43vRkl3gNV7zs8FS3/sZc5ezNCSfBOAJCv36H2dp7XxMTBG65B6i7r7ANn6ZGNJFMsTZRLDoiC1rk8lXQEyDk9SqBrIp544970Fb5U20c4HNQqX71HcRY16zH0XDD9alde8Bl9QGurCMdpHeH+cXADRvxxcJ9XcVcZv/0rY2hKtu5DqFAIIawIDAQABo4IDezCCA3cwggEkBgNVHSAEggEbMIIBFzCCARMGDCqBS4mPjw8KASABADCCAQEwKQYIKwYBBQUHAgEWHWh0dHBzOi8vd3d3Lm5hcm9kbmktY2EuZ292LmN6MIHTBggrBgEFBQcCAjCBxhqBw1RlbnRvIGt2YWxpZmlrb3ZhbnkgY2VydGlmaWthdCBwcm8gZWxla3Ryb25pY2tvdSBwZWNldCBieWwgdnlkYW4gdiBzb3VsYWR1IHMgbmFyaXplbmltIEVVIGMuIDkxMC8yMDE0LlRoaXMgaXMgYSBxdWFsaWZpZWQgY2VydGlmaWNhdGUgZm9yIGVsZWN0cm9uaWMgc2VhbCBhY2NvcmRpbmcgdG8gUmVndWxhdGlvbiAoRVUpIE5vIDkxMC8yMDE0LjCBmwYIKwYBBQUHAQMEgY4wgYswCAYGBACORgEBMGoGBgQAjkYBBTBgMC4WKGh0dHBzOi8vd3d3Lm5hcm9kbmktY2EuZ292LmN6L3Bkc19jcy5wZGYTAmNzMC4WKGh0dHBzOi8vd3d3Lm5hcm9kbmktY2EuZ292LmN6L3Bkc19lbi5wZGYTAmVuMBMGBgQAjkYBBjAJBgcEAI5GAQYCMIGzBgNVHR8EgaswgagwNqA0oDKGMGh0dHA6Ly9jcmxkcDEubmFyb2RuaS1jYS5nb3YuY3ovc3ViMUNBMjNfcnNhLmNybDA2oDSgMoYwaHR0cDovL2NybGRwMi5uYXJvZG5pLWNhLmdvdi5jei9zdWIxQ0EyM19yc2EuY3JsMDagNKAyhjBodHRwOi8vY3JsZHAzLm5hcm9kbmktY2EuZ292LmN6L3N1YjFDQTIzX3JzYS5jcmwwgYUGCCsGAQUFBwEBBHkwdzA9BggrBgEFBQcwAoYxaHR0cDovL2NhY2VydHMubmFyb2RuaS1jYS5nb3YuY3ovc3ViMUNBMjNfcnNhLmNlcjA2BggrBgEFBQcwAYYqaHR0cDovL29jc3AubmFyb2RuaS1jYS5nb3YuY3ovc3ViMUNBMjNfcnNhMAkGA1UdEwQCMAAwDgYDVR0PAQH/BAQDAgbAMBYGA1UdJQEB/wQMMAoGCCsGAQUFBwMIMB0GA1UdDgQWBBQGcF5Gn5/UFQEYq2GdL7aSnxKqezAfBgNVHSMEGDAWgBRtx4Qgb6GUj+jQwiY5CEDQoxwiOTBBBgkqhkiG9w0BAQowNKAPMA0GCWCGSAFlAwQCAQUAoRwwGgYJKoZIhvcNAQEIMA0GCWCGSAFlAwQCAQUAogMCASADggGBACIrm9yprgUBpmhdi5SYHP3MTAswFdXtI1IM/TtdedyvZjwIaiV+K060uDbPwhSQFqE0sScHoClAaLSRE/eevyIVw+vvcJnLCvHy8FcYloNThTlJmZvnuqKDz+7g/XDBfivZc/86Dgjoz3Ksl1qOQBYIiCUGH84Q1X5tCrNQZ8/SpRDyCf5UoyWIU9hELIcHAieDPHFDq1GzG9YjsnNy0tYrxkESywXOXIj646to5nRQS8fSWwHcXFqSSSdi/gTGx42GX/03EF4uIToFdeo3R1IoxCbwkc0QFxhPGif799p1mYVbbTKLysn1ohxzipyhW873vE9QOroObirzhPXxcHm5QYVgxVZLi8Z2RCzGyI1dZPa+IrwDU4p8W5ix2YPx53RmNkeq0EajNIE6o5j2AVmWJ30EwhVyHncHYwqOLW7Nu/J3bB4jXJIUXZKKOOEWQZjrEreKprPLiTAUDAzLIPbHvhpgZvogkIsTxRO7oA93cid1d2CHmZjW9e/UMXKIoQ==</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0072 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>BnBeRp+f1BUBGKthnS+2kp8Sqns=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(544) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0011 10/2026</Name>
+                            <Name xml:lang="cs">(544) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0011 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0011 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>r8b8u7p4klo0FvL6jx1wLtuXnBc=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(545) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0012 10/2026</Name>
+                            <Name xml:lang="cs">(545) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0012 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0012 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>j5JTv1x7XLZ/US/rW0hOVrmH1LU=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(546) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0141 10/2026</Name>
+                            <Name xml:lang="cs">(546) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0141 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0141 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>1IuRrzmd/CNcCmd49kRvlm+nitU=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(547) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0142 10/2026</Name>
+                            <Name xml:lang="cs">(547) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0142 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0142 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>QOJt8DMWiUnS8z59y47P4JMOzbI=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(548) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0101 10/2026</Name>
+                            <Name xml:lang="cs">(548) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0101 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0101 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>X/Xw5VdRgSqKNbQcdH3fK2OtgC0=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(549) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0102 10/2026</Name>
+                            <Name xml:lang="cs">(549) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0102 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0102 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>/4CecZOxjkVThAzxMX9wVSkYkHk=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(550) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0131 10/2026</Name>
+                            <Name xml:lang="cs">(550) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0131 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0131 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>ehV8K+1OfHzl5cfWAW7Z5AR34n8=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(551) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0132 10/2026</Name>
+                            <Name xml:lang="cs">(551) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0132 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0132 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>wgNPAmGc9XzF14VFZpSfJx1Q9Zs=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(552) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0051 10/2026</Name>
+                            <Name xml:lang="cs">(552) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0051 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0051 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>cKTM75zzTMLFyvsBOp6/H5+S36M=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
+                <TSPService>
+                    <ServiceInformation>
+                        <ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</ServiceTypeIdentifier>
+                        <ServiceName>
+                            <Name xml:lang="en">(553) SSSVD TSU - issuing qualified time stamping - SSSVD TSU0052 10/2026</Name>
+                            <Name xml:lang="cs">(553) SSSVD TSU - vydávání kvalifikovaných časových razítek - SSSVD TSU0052 10/2026</Name>
+                        </ServiceName>
+                        <ServiceDigitalIdentity>
+                            <DigitalId>
+                                <X509Certificate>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</X509Certificate>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SubjectName>OID.2.5.4.97=NTRCZ-19122063, C=CZ, O=Správa státních služeb vytvářejících důvěru, CN=SSSVD TSU0052 10/2026</X509SubjectName>
+                            </DigitalId>
+                            <DigitalId>
+                                <X509SKI>YnKmv1G3FgnUUz/pdI3ReR6XicM=</X509SKI>
+                            </DigitalId>
+                        </ServiceDigitalIdentity>
+                        <ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</ServiceStatus>
+                        <StatusStartingTime>2026-12-08T16:15:00Z</StatusStartingTime>
+                    </ServiceInformation>
+                </TSPService>
             </TSPServices>
         </TrustServiceProvider>
         <TrustServiceProvider>
@@ -21288,4 +21765,4 @@
             </TSPServices>
         </TrustServiceProvider>
     </TrustServiceProviderList>
-<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="id-7e4de4c1ad39dbc157583d83cebfd6c5"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><ds:Reference Id="tl_signing_tool" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><ds:DigestValue>Tnq9iseyn6IZ58GL7Yq28hDF2ytdwJDeogdbecI489KN2O8453fkrPH1ajUu0r1p6HxBUGUTYJefDMQhfNiSHA==</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-id-7e4de4c1ad39dbc157583d83cebfd6c5"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><ds:DigestValue>MWCSwcERAQHClIexhJl1DQQ4L9fvnG1ADDtDCG8DMzbXAL2EvI2bjqJaDjKZNGGUaPc7J5O+fNdFNkdMRHlx0g==</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="value-id-7e4de4c1ad39dbc157583d83cebfd6c5">SGwEwcBbHjJr6qYBEpxC2yT/AbQ368xzCWkICKMFkIZVvjvS1Fgi7Osybvd16dnOAB51sJd9IPbS2TwP1ZE/dMiMgUrtdfdT/6xbvGzAGH3/coHwNtrwGUHCbv0VUjDMdCja0qI0OgP3H3886Q/Yn97//sb1H7k8UvFnDT4WEEu5l59cxnTtUtHTO1EpOwH1Kl99Tj8CbZVeDY6blWH1eOBlSZZbpFVLvZfKO9r1u1uwD48fZFIdVyIt84GjmwpY47WVrRxu+m1zI3U4D5uhwqAy04LIIFccA7jSiMKpwqghBFDKhUQOmVmucbZWT2Jw8jvWJmBqHuj65HtPZOA1Gg==</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIIszCCBuegAwIBAgICWd8wQQYJKoZIhvcNAQEKMDSgDzANBglghkgBZQMEAgEFAKEcMBoGCSqGSIb3DQEBCDANBglghkgBZQMEAgEFAKIDAgEgMIGHMR8wHQYDVQQDDBZOQ0EgU3ViQ0ExL1JTQSAxMC8yMDIzMT4wPAYDVQQKDDVTcHLDoXZhIHN0w6F0bsOtY2ggc2x1xb5lYiB2eXR2w6HFmWVqw61jw61jaCBkxa92xJtydTEXMBUGA1UEYQwOTlRSQ1otMTkxMjIwNjMxCzAJBgNVBAYTAkNaMB4XDTI2MDExNjEwMzAwM1oXDTI5MDExNTEwMzAwM1owgbcxDjAMBgNVBCoMBUZpbGlwMQ8wDQYDVQQEDAZCw61sZWsxFTATBgNVBAMMDEZpbGlwIELDrWxlazEsMCoGA1UECgwjRGlnaXTDoWxuw60gYSBpbmZvcm1hxI1uw60gYWdlbnR1cmExFzAVBgNVBGEMDk5UUkNaLTE3NjUxOTIxMRMwEQYDVQQMDApPRcSMMDAwMDE5MQswCQYDVQQGEwJDWjEUMBIGA1UEBRMLTkNBIC0gMTAwMzkwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDBG/yDZq48zZEn2uWLOMj9sDGSnYNbdwyAWCqP1eCa2mmPKmjBlWMzk23NiI9WO4cUUgbRyLc0DgBvPj/EGxpf17YBnwetC1uds6fMDnjN9U876B01Yjvwu0jhW3r9oBChX7Pvyd45ZdHhJPB4EFUNBbKxCYISMs5W4+Frg16/QzzFBbsDfHHpW/tjmQlSmN2opmWEZFTWXlp+Jz8vd4FWVm+yPBiGzpZIa8HWjlOYlbb3R0lsBNkScTUXxZNLJ9LzgcmpuvPBpfiLXCBM/dJI4SnaSmnaqZMDi8z5mLrqU2e4cm41nr+tWeI/rSxO9nXchGQzBatE5Kh8AsELXUC1AgMBAAGjggQNMIIECTAlBgorBgEEAYG4SAQHBBcwFQwNODMwNTAwMDAwMDIxNAIBAgEB/zAvBglghkgBhvhCAQ0EIhYgMTAwMTAwMDAwMDAwMDAwMTkyMDM2NzAzMDAwMDA5OTcwIQYDVR0RBBowGIEWZmlsaXAuYmlsZWtAZGlhLmdvdi5jejCCATQGA1UdIASCASswggEnMIIBGAYMKoFLiY+PDwoBHgEAMIIBBjApBggrBgEFBQcCARYdaHR0cHM6Ly93d3cubmFyb2RuaS1jYS5nb3YuY3owgdgGCCsGAQUFBwICMIHLGoHIVGVudG8ga3ZhbGlmaWtvdmFueSBjZXJ0aWZpa2F0IHBybyBlbGVrdHJvbmlja3kgcG9kcGlzIGJ5bCB2eWRhbiB2IHNvdWxhZHUgcyBuYXJpemVuaW0gRVUgYy4gOTEwLzIwMTQuVGhpcyBpcyBhIHF1YWxpZmllZCBjZXJ0aWZpY2F0ZSBmb3IgZWxlY3Ryb25pYyBzaWduYXR1cmUgYWNjb3JkaW5nIHRvIFJlZ3VsYXRpb24gKEVVKSBObyA5MTAvMjAxNC4wCQYHBACL7EABAjCBpQYIKwYBBQUHAQMEgZgwgZUwCAYGBACORgEBMAgGBgQAjkYBBDBqBgYEAI5GAQUwYDAuFihodHRwczovL3d3dy5uYXJvZG5pLWNhLmdvdi5jei9wZHNfY3MucGRmEwJjczAuFihodHRwczovL3d3dy5uYXJvZG5pLWNhLmdvdi5jei9wZHNfZW4ucGRmEwJlbjATBgYEAI5GAQYwCQYHBACORgEGATCBswYDVR0fBIGrMIGoMDagNKAyhjBodHRwOi8vY3JsZHAxLm5hcm9kbmktY2EuZ292LmN6L3N1YjFDQTIzX3JzYS5jcmwwNqA0oDKGMGh0dHA6Ly9jcmxkcDIubmFyb2RuaS1jYS5nb3YuY3ovc3ViMUNBMjNfcnNhLmNybDA2oDSgMoYwaHR0cDovL2NybGRwMy5uYXJvZG5pLWNhLmdvdi5jei9zdWIxQ0EyM19yc2EuY3JsMIGFBggrBgEFBQcBAQR5MHcwPQYIKwYBBQUHMAKGMWh0dHA6Ly9jYWNlcnRzLm5hcm9kbmktY2EuZ292LmN6L3N1YjFDQTIzX3JzYS5jZXIwNgYIKwYBBQUHMAGGKmh0dHA6Ly9vY3NwLm5hcm9kbmktY2EuZ292LmN6L3N1YjFDQTIzX3JzYTAJBgNVHRMEAjAAMA4GA1UdDwEB/wQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDAdBgNVHQ4EFgQUdNt4E+lWoAkG3NsrZ24hFg9vszIwHwYDVR0jBBgwFoAUbceEIG+hlI/o0MImOQhA0KMcIjkwQQYJKoZIhvcNAQEKMDSgDzANBglghkgBZQMEAgEFAKEcMBoGCSqGSIb3DQEBCDANBglghkgBZQMEAgEFAKIDAgEgA4IBgQA1oHVfNhZQFK2rZEmpzL8Px31hsVgsyduVnmCAwc4osAmvU3mm+cBhmstFhiIVqim2LnJrf6xZa95DxTOYGuhiTUtJM1MB3FTkNW3US4OnUdmXnN5NWlSNfuQKn6z5NIrp4LZzHjWRz6ftc5lhaBg1ugijjxWL1XpMt1ymAGz04kkI5I6CSgqqO1Djz1ZSwTrOs1rgrYHDVPCHbrxsb19W8zymRuAvOU8e7ZKH/YjO+F71KKmF4bYfeyg9FzUTnEeOt0jQ8DjeioJj92q/z+6okqFmSZAKQzYzi1GsZhJLD8LOyCOsibPAO2vI6BkpIXZTiskLHLFZYRu9F9wejbnqWWUesL9sjHgZxdr/sSzMZrw1/7uiX4xPsVMrEZ8jaQGT+OUMTZWjSRABJ8TvpG6CTdqbnAipoOiygVl1ysmAnb5J6XfespqTs6tIOyQ8iLhOoYa72QwIoZkmGU2XBRcWihJAGuiqm3HlnQVOHDg5uDZWh1bAHfaQ/ZekI1Fe8cA=</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#id-7e4de4c1ad39dbc157583d83cebfd6c5"><xades:SignedProperties Id="xades-id-7e4de4c1ad39dbc157583d83cebfd6c5"><xades:SignedSignatureProperties><xades:SigningTime>2026-11-27T14:45:07Z</xades:SigningTime><xades:SigningCertificateV2><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><ds:DigestValue>mh/2XNJqMDH1LU7MAuc6YeowR9NpEjCqu2Kr+nig+2/04BxopeJ8IN8j7s9nz9e5I5UxOvacGIBMziMsY7ZBsA==</ds:DigestValue></xades:CertDigest><xades:IssuerSerialV2>MIGUMIGNpIGKMIGHMR8wHQYDVQQDDBZOQ0EgU3ViQ0ExL1JTQSAxMC8yMDIzMT4wPAYDVQQKDDVTcHLDoXZhIHN0w6F0bsOtY2ggc2x1xb5lYiB2eXR2w6HFmWVqw61jw61jaCBkxa92xJtydTEXMBUGA1UEYQwOTlRSQ1otMTkxMjIwNjMxCzAJBgNVBAYTAkNaAgJZ3w==</xades:IssuerSerialV2></xades:Cert></xades:SigningCertificateV2></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#tl_signing_tool"><xades:MimeType>text/xml</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></TrustServiceStatusList>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="id-58a41f6083bd5d20cb2bd01b221dba9f"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><ds:Reference Id="tl_signing_tool" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><ds:DigestValue>PY6ytu5DKBa/qDpSYd4GJMiWnsxkVNVpTFpxDNeXwiHKy770UBfcEUKfZ+QgiaMu42NN7mbNZiVcxk7C92AJkQ==</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xades-id-58a41f6083bd5d20cb2bd01b221dba9f"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><ds:DigestValue>DKq+soDIZ2pBClTns+fk20Hu4f5g0NZhWlak/RUWAI4Ds0OwejggQMogPGyJlVv2XTWR639AWLr4fEQ4j398Qg==</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="value-id-58a41f6083bd5d20cb2bd01b221dba9f">Hv7IjSOHCevoCwH0OQ8JDc+r1WbNOg/S6ON1C/ddhf0OPz0AN9ik/p1pfc0HoLWbnsd+SVjGGix7GZmA9rWZ1s4WCMGjBtR05ilz76WcAxa+aXLNSo1qMbpvwZflkRIExszvY/z62TZN0tN2CnpYqhSqdBZYI941/EbXSZEFEEp66SqzjMVzKHaK+Ad5eA9X+atqn4tT2uNNNDl5Jg3fUoZiuTugLVK9bXAAmqtLUemZU5UtrBO1pNKzkH3bfN+K/uEJUAnJQtm590cyxfyAWlAfoobkkF1mayB9oYtChmqlJ7WCbsskGLhSBeB0dJlnK3dvMjhr/XRE8QhPhaGpHA==</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIIszCCBuegAwIBAgICWd8wQQYJKoZIhvcNAQEKMDSgDzANBglghkgBZQMEAgEFAKEcMBoGCSqGSIb3DQEBCDANBglghkgBZQMEAgEFAKIDAgEgMIGHMR8wHQYDVQQDDBZOQ0EgU3ViQ0ExL1JTQSAxMC8yMDIzMT4wPAYDVQQKDDVTcHLDoXZhIHN0w6F0bsOtY2ggc2x1xb5lYiB2eXR2w6HFmWVqw61jw61jaCBkxa92xJtydTEXMBUGA1UEYQwOTlRSQ1otMTkxMjIwNjMxCzAJBgNVBAYTAkNaMB4XDTI2MDExNjEwMzAwM1oXDTI5MDExNTEwMzAwM1owgbcxDjAMBgNVBCoMBUZpbGlwMQ8wDQYDVQQEDAZCw61sZWsxFTATBgNVBAMMDEZpbGlwIELDrWxlazEsMCoGA1UECgwjRGlnaXTDoWxuw60gYSBpbmZvcm1hxI1uw60gYWdlbnR1cmExFzAVBgNVBGEMDk5UUkNaLTE3NjUxOTIxMRMwEQYDVQQMDApPRcSMMDAwMDE5MQswCQYDVQQGEwJDWjEUMBIGA1UEBRMLTkNBIC0gMTAwMzkwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDBG/yDZq48zZEn2uWLOMj9sDGSnYNbdwyAWCqP1eCa2mmPKmjBlWMzk23NiI9WO4cUUgbRyLc0DgBvPj/EGxpf17YBnwetC1uds6fMDnjN9U876B01Yjvwu0jhW3r9oBChX7Pvyd45ZdHhJPB4EFUNBbKxCYISMs5W4+Frg16/QzzFBbsDfHHpW/tjmQlSmN2opmWEZFTWXlp+Jz8vd4FWVm+yPBiGzpZIa8HWjlOYlbb3R0lsBNkScTUXxZNLJ9LzgcmpuvPBpfiLXCBM/dJI4SnaSmnaqZMDi8z5mLrqU2e4cm41nr+tWeI/rSxO9nXchGQzBatE5Kh8AsELXUC1AgMBAAGjggQNMIIECTAlBgorBgEEAYG4SAQHBBcwFQwNODMwNTAwMDAwMDIxNAIBAgEB/zAvBglghkgBhvhCAQ0EIhYgMTAwMTAwMDAwMDAwMDAwMTkyMDM2NzAzMDAwMDA5OTcwIQYDVR0RBBowGIEWZmlsaXAuYmlsZWtAZGlhLmdvdi5jejCCATQGA1UdIASCASswggEnMIIBGAYMKoFLiY+PDwoBHgEAMIIBBjApBggrBgEFBQcCARYdaHR0cHM6Ly93d3cubmFyb2RuaS1jYS5nb3YuY3owgdgGCCsGAQUFBwICMIHLGoHIVGVudG8ga3ZhbGlmaWtvdmFueSBjZXJ0aWZpa2F0IHBybyBlbGVrdHJvbmlja3kgcG9kcGlzIGJ5bCB2eWRhbiB2IHNvdWxhZHUgcyBuYXJpemVuaW0gRVUgYy4gOTEwLzIwMTQuVGhpcyBpcyBhIHF1YWxpZmllZCBjZXJ0aWZpY2F0ZSBmb3IgZWxlY3Ryb25pYyBzaWduYXR1cmUgYWNjb3JkaW5nIHRvIFJlZ3VsYXRpb24gKEVVKSBObyA5MTAvMjAxNC4wCQYHBACL7EABAjCBpQYIKwYBBQUHAQMEgZgwgZUwCAYGBACORgEBMAgGBgQAjkYBBDBqBgYEAI5GAQUwYDAuFihodHRwczovL3d3dy5uYXJvZG5pLWNhLmdvdi5jei9wZHNfY3MucGRmEwJjczAuFihodHRwczovL3d3dy5uYXJvZG5pLWNhLmdvdi5jei9wZHNfZW4ucGRmEwJlbjATBgYEAI5GAQYwCQYHBACORgEGATCBswYDVR0fBIGrMIGoMDagNKAyhjBodHRwOi8vY3JsZHAxLm5hcm9kbmktY2EuZ292LmN6L3N1YjFDQTIzX3JzYS5jcmwwNqA0oDKGMGh0dHA6Ly9jcmxkcDIubmFyb2RuaS1jYS5nb3YuY3ovc3ViMUNBMjNfcnNhLmNybDA2oDSgMoYwaHR0cDovL2NybGRwMy5uYXJvZG5pLWNhLmdvdi5jei9zdWIxQ0EyM19yc2EuY3JsMIGFBggrBgEFBQcBAQR5MHcwPQYIKwYBBQUHMAKGMWh0dHA6Ly9jYWNlcnRzLm5hcm9kbmktY2EuZ292LmN6L3N1YjFDQTIzX3JzYS5jZXIwNgYIKwYBBQUHMAGGKmh0dHA6Ly9vY3NwLm5hcm9kbmktY2EuZ292LmN6L3N1YjFDQTIzX3JzYTAJBgNVHRMEAjAAMA4GA1UdDwEB/wQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDAdBgNVHQ4EFgQUdNt4E+lWoAkG3NsrZ24hFg9vszIwHwYDVR0jBBgwFoAUbceEIG+hlI/o0MImOQhA0KMcIjkwQQYJKoZIhvcNAQEKMDSgDzANBglghkgBZQMEAgEFAKEcMBoGCSqGSIb3DQEBCDANBglghkgBZQMEAgEFAKIDAgEgA4IBgQA1oHVfNhZQFK2rZEmpzL8Px31hsVgsyduVnmCAwc4osAmvU3mm+cBhmstFhiIVqim2LnJrf6xZa95DxTOYGuhiTUtJM1MB3FTkNW3US4OnUdmXnN5NWlSNfuQKn6z5NIrp4LZzHjWRz6ftc5lhaBg1ugijjxWL1XpMt1ymAGz04kkI5I6CSgqqO1Djz1ZSwTrOs1rgrYHDVPCHbrxsb19W8zymRuAvOU8e7ZKH/YjO+F71KKmF4bYfeyg9FzUTnEeOt0jQ8DjeioJj92q/z+6okqFmSZAKQzYzi1GsZhJLD8LOyCOsibPAO2vI6BkpIXZTiskLHLFZYRu9F9wejbnqWWUesL9sjHgZxdr/sSzMZrw1/7uiX4xPsVMrEZ8jaQGT+OUMTZWjSRABJ8TvpG6CTdqbnAipoOiygVl1ysmAnb5J6XfespqTs6tIOyQ8iLhOoYa72QwIoZkmGU2XBRcWihJAGuiqm3HlnQVOHDg5uDZWh1bAHfaQ/ZekI1Fe8cA=</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#id-58a41f6083bd5d20cb2bd01b221dba9f"><xades:SignedProperties Id="xades-id-58a41f6083bd5d20cb2bd01b221dba9f"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-14T12:52:03Z</xades:SigningTime><xades:SigningCertificateV2><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><ds:DigestValue>mh/2XNJqMDH1LU7MAuc6YeowR9NpEjCqu2Kr+nig+2/04BxopeJ8IN8j7s9nz9e5I5UxOvacGIBMziMsY7ZBsA==</ds:DigestValue></xades:CertDigest><xades:IssuerSerialV2>MIGUMIGNpIGKMIGHMR8wHQYDVQQDDBZOQ0EgU3ViQ0ExL1JTQSAxMC8yMDIzMT4wPAYDVQQKDDVTcHLDoXZhIHN0w6F0bsOtY2ggc2x1xb5lYiB2eXR2w6HFmWVqw61jw61jaCBkxa92xJtydTEXMBUGA1UEYQwOTlRSQ1otMTkxMjIwNjMxCzAJBgNVBAYTAkNaAgJZ3w==</xades:IssuerSerialV2></xades:Cert></xades:SigningCertificateV2></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#tl_signing_tool"><xades:MimeType>text/xml</xades:MimeType></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></TrustServiceStatusList>
