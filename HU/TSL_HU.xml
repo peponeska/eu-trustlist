@@ -4,7 +4,7 @@
 *******************************************************************************
 	Application: TL
 	API:         A2-Polysys CryptoSigno Interop JAVA API v2.6.1 b161
-	Date:        2026. 10. 19. 11:56:08.090 CEST [2026-10-19T09:56:08Z]
+	Date:        2026. 12. 16. 12:44:40.304 CET [2026-12-16T11:44:40Z]
 *******************************************************************************
 -->
 <tsl:TrustServiceStatusList xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:ns3="http://uri.etsi.org/02231/v2/additionaltypes#" xmlns:ns4="http://uri.etsi.org/01903/v1.3.2#" xmlns:ns5="http://uri.etsi.org/TrstSvc/SvcInfoExt/eSigDir-1999-93-EC-TrustedList/#" xmlns:ns6="http://uri.etsi.org/01903/v1.4.1#" xmlns:tsl="http://uri.etsi.org/02231/v2#" Id="TrustServiceStatusList-1" TSLTag="http://uri.etsi.org/19612/TSLTag">
@@ -13,12 +13,12 @@
 *******************************************************************************
 	Application: TL 5.4.1.2026.04.06.122713
 	API:         A2 TSL API v6.0.5 b20260406
-	Date:        2026. 10. 19. 11:56:02.793 CEST [2026-10-19T09:56:02Z]
+	Date:        2026. 12. 16. 12:44:33.642 CET [2026-12-16T11:44:33Z]
 *******************************************************************************
 -->
 <tsl:SchemeInformation>
 <tsl:TSLVersionIdentifier>6</tsl:TSLVersionIdentifier>
-<tsl:TSLSequenceNumber>100</tsl:TSLSequenceNumber>
+<tsl:TSLSequenceNumber>101</tsl:TSLSequenceNumber>
 <tsl:TSLType>http://uri.etsi.org/TrstSvc/TrustedList/TSLType/EUgeneric</tsl:TSLType>
 <tsl:SchemeOperatorName>
 <tsl:Name xml:lang="en">National Media and Infocommunications Authority, Hungary</tsl:Name>
@@ -354,8 +354,8 @@ y6HL3A==
 </tsl:AdditionalInformation>
 </tsl:OtherTSLPointer>
 </tsl:PointersToOtherTSL>
-<tsl:ListIssueDateTime>2026-10-19T11:00:00Z</tsl:ListIssueDateTime>
-<tsl:NextUpdate><tsl:dateTime>2027-04-16T14:00:00Z</tsl:dateTime></tsl:NextUpdate>
+<tsl:ListIssueDateTime>2026-12-16T12:00:00Z</tsl:ListIssueDateTime>
+<tsl:NextUpdate><tsl:dateTime>2027-06-15T10:00:00Z</tsl:dateTime></tsl:NextUpdate>
 <tsl:DistributionPoints>
 <tsl:URI>https://www.nmhh.hu/tl/pub/HU_TL.xml</tsl:URI>
 <tsl:URI>https://www.nmhh.hu/tl/pub/HU_TL.pdf</tsl:URI>
@@ -4239,8 +4239,8 @@ GIUe2aGPv0Pg7xbMo9UB2V4=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>Le3AoLIoPTpjEAeyyDt/XnrGDYU=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-06-30T22:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/deprecatedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>http://www.e-szigno.hu/sigkca2009.crl</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>http://sigkocsp2009.e-szigno.hu</tsl:ServiceSupplyPoint>
@@ -4259,6 +4259,31 @@ GIUe2aGPv0Pg7xbMo9UB2V4=
 </tsl:ServiceInformationExtensions>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/CA/PKC</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Signature Class 3 KET e-Szigno CA 2009</tsl:Name>
+<tsl:Name xml:lang="hu">Signature Class 3 KET e-Szigno CA 2009</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>Le3AoLIoPTpjEAeyyDt/XnrGDYU=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>Le3AoLIoPTpjEAeyyDt/XnrGDYU=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-06-30T22:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceInformationExtensions>
+<tsl:Extension Critical="false">
+<AdditionalServiceInformation xmlns="http://uri.etsi.org/02231/v2#">
+    <URI xml:lang="en">http://uri.etsi.org/TrstSvc/TrustedList/SvcInfoExt/ForeSignatures</URI>
+</AdditionalServiceInformation>
+</tsl:Extension>
+<tsl:Extension Critical="false">
+<AdditionalServiceInformation xmlns="http://uri.etsi.org/02231/v2#">
+    <URI xml:lang="en">http://uri.etsi.org/TrstSvc/TrustedList/SvcInfoExt/ForeSeals</URI>
+</AdditionalServiceInformation>
+</tsl:Extension>
+</tsl:ServiceInformationExtensions>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/CA/PKC</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -5288,8 +5313,8 @@ JEnkCADaJDLR7VqsuKl9NzsA1dNfv4bl+BsPRQ==
 </tsl:X509Certificate>
 </tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/deprecatedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://archivmail.e-szigno.hu/arupload</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://archivum.e-szigno.hu/menu</tsl:ServiceSupplyPoint>
@@ -5306,6 +5331,32 @@ JEnkCADaJDLR7VqsuKl9NzsA1dNfv4bl+BsPRQ==
 </tsl:Extension>
 </tsl:ServiceInformationExtensions>
 </tsl:ServiceInformation>
+<tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/Archiv</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">e-Szignó Archívum</tsl:Name>
+<tsl:Name xml:lang="hu">e-Szignó Archívum</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceInformationExtensions>
+<tsl:Extension Critical="false">
+<AdditionalServiceInformation xmlns="http://uri.etsi.org/02231/v2#">
+    <URI xml:lang="en">http://www.nmhh.hu/tl/ServiceStatus/QualifiedatNationalLevel</URI>
+</AdditionalServiceInformation>
+</tsl:Extension>
+</tsl:ServiceInformationExtensions>
+</tsl:ServiceHistoryInstance>
+</tsl:ServiceHistory>
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
@@ -5529,8 +5580,8 @@ JEnkCADaJDLR7VqsuKl9NzsA1dNfv4bl+BsPRQ==
 </tsl:X509Certificate>
 </tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://archivmail.e-szigno.hu/arupload</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://archivum.e-szigno.hu/menu</tsl:ServiceSupplyPoint>
@@ -5552,6 +5603,37 @@ JEnkCADaJDLR7VqsuKl9NzsA1dNfv4bl+BsPRQ==
 </tsl:Extension>
 </tsl:ServiceInformationExtensions>
 </tsl:ServiceInformation>
+<tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/PSES/Q</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">e-Szignó Archívum</tsl:Name>
+<tsl:Name xml:lang="hu">e-Szignó Archívum</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ge3fG5Wb0osHXEe0btu/IRL+hgk=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceInformationExtensions>
+<tsl:Extension Critical="false">
+<AdditionalServiceInformation xmlns="http://uri.etsi.org/02231/v2#">
+    <URI xml:lang="en">http://uri.etsi.org/TrstSvc/TrustedList/SvcInfoExt/ForeSignatures</URI>
+</AdditionalServiceInformation>
+</tsl:Extension>
+<tsl:Extension Critical="false">
+<AdditionalServiceInformation xmlns="http://uri.etsi.org/02231/v2#">
+    <URI xml:lang="en">http://uri.etsi.org/TrstSvc/TrustedList/SvcInfoExt/ForeSeals</URI>
+</AdditionalServiceInformation>
+</tsl:Extension>
+</tsl:ServiceInformationExtensions>
+</tsl:ServiceHistoryInstance>
+</tsl:ServiceHistory>
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
@@ -6192,14 +6274,27 @@ NdD+KVu3cTItQO3g5JZJ54/6o/AcO6aXwyjUE8UJA1ysQrWi9QYM
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>XP3k4SZiiEfPRrpF+mKJFZLPPKo=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2009 01</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2009 01</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>XP3k4SZiiEfPRrpF+mKJFZLPPKo=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>XP3k4SZiiEfPRrpF+mKJFZLPPKo=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6263,14 +6358,27 @@ vq+NxLUEmyvai/4bQ/Q+e1dhnrFE8t+/HrSdMSN08JxXJcCMTj4G
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>k9wQwcTTRLxsUx0hxxh0Y0tuAR0=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2009 02</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2009 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>k9wQwcTTRLxsUx0hxxh0Y0tuAR0=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>k9wQwcTTRLxsUx0hxxh0Y0tuAR0=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6305,6 +6413,7 @@ vq+NxLUEmyvai/4bQ/Q+e1dhnrFE8t+/HrSdMSN08JxXJcCMTj4G
 <tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2009 03</tsl:Name>
 </tsl:ServiceName>
 <tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>mH4uZlNGFUdyVc5C40XM8ooUoXc=</tsl:X509SKI></tsl:DigitalId>
 <tsl:DigitalId>
 <tsl:X509Certificate>
 MIIFCTCCA/GgAwIBAgIBEjANBgkqhkiG9w0BAQsFADCBgjELMAkGA1UEBhMCSFUxETAPBgNVBAcM
@@ -6332,16 +6441,28 @@ OtjzKilUQ2ca8JgKa7D+GzSF2WDHhWpQvwej0rUsp4Iw0IxHuLjFTtKk9meA5hanzKWVRZ9GNOv1
 NZn/V1wzir7uP/ddo7afgp8Wvh6jZCP3ZE/2IUo+NfE1+Aw3MMiI
 </tsl:X509Certificate>
 </tsl:DigitalId>
-<tsl:DigitalId><tsl:X509SKI>mH4uZlNGFUdyVc5C40XM8ooUoXc=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2009 03</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2009 03</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>mH4uZlNGFUdyVc5C40XM8ooUoXc=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>mH4uZlNGFUdyVc5C40XM8ooUoXc=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6405,14 +6526,27 @@ M8Lsp86Oj2gULr2HTndaG8ivWshEJmH7AxBCJMq/FLaJ27qI9V5l
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>XXQGXjlsTH0SloITp2VWEj/fSAw=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2009 04</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2009 04</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>XXQGXjlsTH0SloITp2VWEj/fSAw=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>XXQGXjlsTH0SloITp2VWEj/fSAw=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6476,14 +6610,27 @@ unPuI6tN27WGsI2MVOWMNzjeFNI6enIKMhWPn3G5injYk9r+ejvJ
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>Nv2CahEIOX9IcV2ebizYPevQtJw=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2009 05</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2009 05</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>Nv2CahEIOX9IcV2ebizYPevQtJw=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>Nv2CahEIOX9IcV2ebizYPevQtJw=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6622,14 +6769,27 @@ P1O0rBfQRqEThdTCoLRlfgMFDMDi6E7QBssmHrFNERdOEYvcVPHM
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>nDyC/pJZ7nZrQyMBmdu0cuK0opA=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2010 01</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2010 01</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>nDyC/pJZ7nZrQyMBmdu0cuK0opA=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>nDyC/pJZ7nZrQyMBmdu0cuK0opA=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6693,14 +6853,27 @@ QfCvnba18MF5zksvK0krYdkM7vFp0Ya/Uds5hl9QVf0M1WBUgHvV
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>HEwEyGnUX8tl4EDEIhB/YcahtGE=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2010 02</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2010 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>HEwEyGnUX8tl4EDEIhB/YcahtGE=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>HEwEyGnUX8tl4EDEIhB/YcahtGE=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6764,14 +6937,27 @@ zYEKA8g8yOCg4T3FEOpHj5TZpUoE8Dg5hhdjO2ijBPEEVqOHOsrH
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>dFACjcz65/TsYSzTrJPG0Pob2xs=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2010 03</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2010 03</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>dFACjcz65/TsYSzTrJPG0Pob2xs=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>dFACjcz65/TsYSzTrJPG0Pob2xs=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6835,14 +7021,27 @@ nl5L/jgsd0iU55dQFRm0UUibjykAPdeBXBh/mEHTFU6v42tjGaR3
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>PTe6OJIv2EZa3yMgZPC28rGZhsg=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2010 04</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2010 04</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>PTe6OJIv2EZa3yMgZPC28rGZhsg=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>PTe6OJIv2EZa3yMgZPC28rGZhsg=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6906,14 +7105,27 @@ RpjUsiumTZDH8lElneYeh+jIxoBKSxUwjcDyrKNHiOBCsF3GKEyq
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>tY2cYVsJuMaBZahhsgO15BHbEkk=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2010 05</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2010 05</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>tY2cYVsJuMaBZahhsgO15BHbEkk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>tY2cYVsJuMaBZahhsgO15BHbEkk=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -6977,14 +7189,27 @@ cZ+Ma+yfCbQYHm6I4w1RXMv22+2yZ1WcX2Yc30J/PMSePId9biQLX5ZfuHL1EqeAJe0=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>nWZQ7vg5u6GW9vsYJOBauMYHUFU=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2011 01</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2011 01</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>nWZQ7vg5u6GW9vsYJOBauMYHUFU=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>nWZQ7vg5u6GW9vsYJOBauMYHUFU=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7048,14 +7273,27 @@ a5k2HhX0Zseqj7+5GztgwBOt9jyZ9KFtRvTV56w96A+skjZ9PUireMyEFoX4aVi9DTQ=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>cg9pRw5GaYoURK7TvLlFzyp3snI=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2011 02</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2011 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>cg9pRw5GaYoURK7TvLlFzyp3snI=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>cg9pRw5GaYoURK7TvLlFzyp3snI=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7119,14 +7357,27 @@ qZ0TjXkl+k/ZDW4CNonvwpPPbZxeJF5z98KmZDwh5RKts7IAkZKxOqNOgQ2FPcVjyvM=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>lSDy5dszSdvv+yM1VkEV6w351eI=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2011 03</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2011 03</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>lSDy5dszSdvv+yM1VkEV6w351eI=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>lSDy5dszSdvv+yM1VkEV6w351eI=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7190,14 +7441,27 @@ alyrkfUKxnJ/12+l20D6q07fZWUma4eiIfsm6IU5rVvxc88c8mqYYWsnafwxAPRmeBY=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>CdLIiKS5y7QaH1YkCDar7ddkGTw=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2011 04</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2011 04</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>CdLIiKS5y7QaH1YkCDar7ddkGTw=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>CdLIiKS5y7QaH1YkCDar7ddkGTw=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7261,14 +7525,27 @@ GjfYp0ZkEJseCsPp9oY2JWDINPQLUWTD+t7j9EoOAWEi4U77tOYOPHQYDDmLPMNbM6vcgq43H3mq
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>Oy5yklzon4sZWZpk8ZQzS9rTrdA=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2011 05</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2011 05</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>Oy5yklzon4sZWZpk8ZQzS9rTrdA=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>Oy5yklzon4sZWZpk8ZQzS9rTrdA=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7332,14 +7609,27 @@ Z0f79G3bk72x2ZD+F/ksNuk5HHasfeQ+aXmUtNNCBgafPVFkJg/1mrXVdDSpAbELC4k4cAIeL7VV
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>1E4QTgD8ONl2MSBGKHwxQlxPA+k=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 01</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 01</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>1E4QTgD8ONl2MSBGKHwxQlxPA+k=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>1E4QTgD8ONl2MSBGKHwxQlxPA+k=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7403,14 +7693,27 @@ CD9QfCZbERODZzGGLR5+KBnWQTnNdoeX5qQsSlmxBTl6RW4Xhy58E/60DuuhzdS7Do8=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>NLBIUyoiTlzy+F36vj7+lxcy/wE=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 02</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>NLBIUyoiTlzy+F36vj7+lxcy/wE=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>NLBIUyoiTlzy+F36vj7+lxcy/wE=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7474,14 +7777,27 @@ x1NOxb3YxcMfHMpvX1r1W0VBcGJwlal0zGyPWIeEOnbVEnFlh2+Yetuqsg04SJBqfk8=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>sgwV1jCQkB5nZqu4J1eJrYOZ47U=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 03</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 03</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>sgwV1jCQkB5nZqu4J1eJrYOZ47U=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>sgwV1jCQkB5nZqu4J1eJrYOZ47U=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7545,14 +7861,27 @@ yRLB/8Vn9uETOjhMTXN0/xFJsm0VnvCJazxAOIWcJQjZ46oGXLIsSwW5sGBP7lFxot4=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>+MvIIJjY3Xnbmcue3ZWG4+9/VvE=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 04</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 04</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>+MvIIJjY3Xnbmcue3ZWG4+9/VvE=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>+MvIIJjY3Xnbmcue3ZWG4+9/VvE=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7616,14 +7945,27 @@ wtOybpe1v5Z1nnwzK8bKySyGUM5+719JjauemEakYCLvQ0/p+3KlEKlXKeN7SWOTtPvOGl2exlN7
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>DX+e9DKex1ydILgFY8+xnPGkdtE=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 05</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 05</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>DX+e9DKex1ydILgFY8+xnPGkdtE=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>DX+e9DKex1ydILgFY8+xnPGkdtE=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7687,14 +8029,27 @@ sBOSuf+5xTT1QYnUwIzvwo5279NfmGTbWLQ4KIO1YIJ/n98sN7VCiSCnCzBl9QEfk0U=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>TLDjDQwe2RLOG2axtjnzRqJ6ZQI=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 06</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 06</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>TLDjDQwe2RLOG2axtjnzRqJ6ZQI=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>TLDjDQwe2RLOG2axtjnzRqJ6ZQI=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7758,14 +8113,27 @@ OpaqUPzmVkBtg4GheJ/3yA2VWRgNuHkyNMGNyrBor29wJnn+yss8AGjH3VhsnMIUfgc=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>PgOjzsWZ/0vUp0lbfnWU7nai4XY=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 07</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 07</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>PgOjzsWZ/0vUp0lbfnWU7nai4XY=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>PgOjzsWZ/0vUp0lbfnWU7nai4XY=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7829,14 +8197,27 @@ IZB5+KmK9tLsQqUu2BN7T+k0jPO9K+EUEkzgcpuW0w/a6XBWJYUlP6/bQ3ch9pRZqoY=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>a8aWVA0Up18wJgEa3T9ruJ7ZnBs=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 08</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 08</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>a8aWVA0Up18wJgEa3T9ruJ7ZnBs=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>a8aWVA0Up18wJgEa3T9ruJ7ZnBs=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7900,14 +8281,27 @@ Nm8WDccYC+iisZ5O7zvNYgCV5bn/N3t1VKuUqrqim4iQWzuXBMSWsaQyiL++dAehnps=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>S8K1UMJxugeq5eKl+vf76EXxWUQ=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2012 09</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2012 09</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>S8K1UMJxugeq5eKl+vf76EXxWUQ=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>S8K1UMJxugeq5eKl+vf76EXxWUQ=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -7971,14 +8365,27 @@ voNHpO+jw8bCsTJoAxGdEuXoBwurTCIGmVdn6JxBfmFlGeHFHZIMjuAm/ZZjQpwy88Q9eMzp1Mq9
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>Yl+lZqkFGRg00fgm3VkFy2J35hs=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 01</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 01</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>Yl+lZqkFGRg00fgm3VkFy2J35hs=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>Yl+lZqkFGRg00fgm3VkFy2J35hs=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8042,14 +8449,27 @@ ogs3agJ1sSKsJ+Rir8dBZenAbakZjlQSOtY9uygS9OMIHm1xMg4AWnV66AH97hkzGfA=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>F587aabbD968zYsSHB5RBufqAR8=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 02</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>F587aabbD968zYsSHB5RBufqAR8=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>F587aabbD968zYsSHB5RBufqAR8=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8113,14 +8533,27 @@ gvJpe+SNcO16rOKxqTW8xHBbEV98n1IwkqOwfvGO/asJetuF+ZeqTQWG9QnRNYBQqIg=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>e1bbUInvag8ATFA5ahJmRtAmhnM=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 03</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 03</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>e1bbUInvag8ATFA5ahJmRtAmhnM=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>e1bbUInvag8ATFA5ahJmRtAmhnM=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8184,14 +8617,27 @@ x3FKH385sRRCsZCL032GENybIoJf42TFGraJ5e5nW3lAN262HpcRT49hqs+QVNmJc64=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>JW26giD71l0dgLFh3t9+rAMLqWU=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 04</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 04</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>JW26giD71l0dgLFh3t9+rAMLqWU=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>JW26giD71l0dgLFh3t9+rAMLqWU=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8255,14 +8701,27 @@ UqkMQgNe0vAYYLTVXS2TuJ3uLXiam78dlFqRXghI0l0k7rimpIe7u4UFrlTz1Lf89Gg=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>BtqlfLCqsTm37V+EfcsDM8uMvhk=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 05</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 05</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>BtqlfLCqsTm37V+EfcsDM8uMvhk=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>BtqlfLCqsTm37V+EfcsDM8uMvhk=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8326,14 +8785,27 @@ BdU2nhDoIY4B8qbF0IBZsQqxEIZiwdrIXBgRWAocMWzF3o7ISkh1ZUafe7GYnqFoWyw=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>gAL7xACcnIVMEP5OHw+tuy8JonA=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 06</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 06</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>gAL7xACcnIVMEP5OHw+tuy8JonA=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>gAL7xACcnIVMEP5OHw+tuy8JonA=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8397,14 +8869,27 @@ IJROQZ+b+87rVBSEd04ByfXAOXQ258tPOFlculm6exSLXo7JhS5B4dxIN/QXzB19EZw=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>Y47ytAq7XqzCCIRhcl+qVUQpep0=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 07</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 07</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>Y47ytAq7XqzCCIRhcl+qVUQpep0=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>Y47ytAq7XqzCCIRhcl+qVUQpep0=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8468,14 +8953,27 @@ bnOESX7dAKANe/hBSoe9Yd6CCP7LgvxCsldEOazWH0xKG82jSN8xn+9BHEOZDLAbOrs=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>aTEoIMVwSC4mpyWjNKVyXJIeBWQ=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 08</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 08</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>aTEoIMVwSC4mpyWjNKVyXJIeBWQ=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>aTEoIMVwSC4mpyWjNKVyXJIeBWQ=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8539,14 +9037,27 @@ N594mj29PG/m5SXzhN7TgRi29FQDyaiC6vHUzt0iivqrxFa1lQ2+85sig2ilJoPcxLI=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>ViqgxmRz/ECnJVPiR6uGYhaeZQY=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 09</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 09</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>ViqgxmRz/ECnJVPiR6uGYhaeZQY=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>ViqgxmRz/ECnJVPiR6uGYhaeZQY=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8610,14 +9121,27 @@ ETI6kc0wTRI8cwRz6IO2t6fkIxFote+xUkQtWOiYszL2G2u6SXJWlWrYoiRChnonQss=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>KD26BfcRg7QPTB9GlfpKUjT3b18=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 10</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 10</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>KD26BfcRg7QPTB9GlfpKUjT3b18=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>KD26BfcRg7QPTB9GlfpKUjT3b18=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8681,14 +9205,27 @@ ONcJGVa+r2j0DgUhOCfl9rY9cZzaDUoys807hpl8tDc5T0ziQFGtETcvFv0rAGRNwTI=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>F+j4eaj+RbDjqrTE7vGD3qUnfFQ=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 11</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 11</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>F+j4eaj+RbDjqrTE7vGD3qUnfFQ=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>F+j4eaj+RbDjqrTE7vGD3qUnfFQ=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8752,14 +9289,27 @@ MRalgLEvRaGkWl/PqXnhAQWEovglrpkrsM3OLdZPtBJlKLAy3TWmO7KwGGxILmtqJgQ=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>3/WDijyJ8IYuzjArdTNNFsoQUEg=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2013 12</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2013 12</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>3/WDijyJ8IYuzjArdTNNFsoQUEg=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>3/WDijyJ8IYuzjArdTNNFsoQUEg=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8823,14 +9373,27 @@ rYSjQsv1050/qf3toCy4trwUo1uymyGaAeFY/mx8DLUf93yKa2xIMJNIr0tdZSBxbHT5HOo4Bdt4
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>VpkOxMeRxLB2l/cYwOQ/k8nBoMo=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 01</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 01</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>VpkOxMeRxLB2l/cYwOQ/k8nBoMo=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>VpkOxMeRxLB2l/cYwOQ/k8nBoMo=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8894,14 +9457,27 @@ QlZZ2EkcOawghBjjil5k+m0kCtvLGsNkcGX1tL1mnc+yR8iamCSWSItWERg4wvYNbUc=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>YB3WITtra+jaE2NA59xxTkxodZI=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 02</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>YB3WITtra+jaE2NA59xxTkxodZI=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>YB3WITtra+jaE2NA59xxTkxodZI=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -8965,14 +9541,27 @@ SNV/uLVR3VtwB/q0L52ybGHNJVz/QvA5ZhDk1elDQMUmQAfvw4WJXrsEg1PeA6uCkow=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>UhYhjmWWL4Xa4WucwvcYn9spnVo=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 03</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 03</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>UhYhjmWWL4Xa4WucwvcYn9spnVo=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>UhYhjmWWL4Xa4WucwvcYn9spnVo=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9036,14 +9625,27 @@ nI+TvqFJMa/M8g4vciJp9prtcVAEft06uOan3yhh3dftzyCDKVtntujhd6jmUgZL6Yk=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>8TCmXU/CaJ3k8+R8p1bHDS44X/c=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 04</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 04</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>8TCmXU/CaJ3k8+R8p1bHDS44X/c=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>8TCmXU/CaJ3k8+R8p1bHDS44X/c=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9107,14 +9709,27 @@ P6trLBZMq44jCQEdMRXG669rFZNbZQ1UGIUrdd1hn954xPU5cS/zmBxT5YsXILrU8ZojURdjbX5U
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>2/XbpCBjYy8c6PGZ6CDT6VmkTnU=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 05</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 05</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>2/XbpCBjYy8c6PGZ6CDT6VmkTnU=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>2/XbpCBjYy8c6PGZ6CDT6VmkTnU=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9178,14 +9793,27 @@ xNTV0q32GIwB3HlpYFWUxddmQMKOfjOdnYrrb/hKM/TYJTA63yj0Xs69XQQHyzTGcwA=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>jOiwGkaZbgqjxrj8j4uXg08WH9s=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 06</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 06</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>jOiwGkaZbgqjxrj8j4uXg08WH9s=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>jOiwGkaZbgqjxrj8j4uXg08WH9s=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9249,14 +9877,27 @@ hbUqUtGmLXNgodMyGsCky1/EWDcfMQmpkkWqtCFo0rujhh49kVCiyJDWI0NZYordWBQ=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>Gvo1vzQCO/yckejwUDTiRkXU6P0=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 07</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 07</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>Gvo1vzQCO/yckejwUDTiRkXU6P0=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>Gvo1vzQCO/yckejwUDTiRkXU6P0=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9320,14 +9961,27 @@ Idvy+SZ7LCMs5Igwy1yU6JeTNySX+TaUpprHZJmuTddnKZeWllJtGWdaOMhgznd/qrE=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>RJ8/AidBIGF3EhgBk3aBiYOsxR0=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 08</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 08</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>RJ8/AidBIGF3EhgBk3aBiYOsxR0=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>RJ8/AidBIGF3EhgBk3aBiYOsxR0=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9391,14 +10045,27 @@ MH57klabyuTnu23uMB41ktzLMa46ERjMX+C7bhgSwc5Axqgjp/oOl4Rp2W+uaN+Dqgk=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>2wC4i7q6tQ40EOlNeFFmqEuKbUY=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 09</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 09</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>2wC4i7q6tQ40EOlNeFFmqEuKbUY=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>2wC4i7q6tQ40EOlNeFFmqEuKbUY=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9462,14 +10129,27 @@ Oz2MhnzJ3bGGFjgQuHBkls8yXKfvuQr9CNYOyFFSjXQGfaTOnVnukdYbbxsGgF00Nc4=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>PZms63MxIumhzF0Sh139C1MXCB4=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 10</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 10</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>PZms63MxIumhzF0Sh139C1MXCB4=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>PZms63MxIumhzF0Sh139C1MXCB4=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9533,14 +10213,27 @@ K1RoebAEnBbp9mW2YuyO5nzkDWRHIoapS26CRnTzpo1P3ecch1RrXuA+YOYw1i7/04I=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>9yh0yOf+Uppg31EWlbDGYUeqE20=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 11</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 11</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>9yh0yOf+Uppg31EWlbDGYUeqE20=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>9yh0yOf+Uppg31EWlbDGYUeqE20=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -9604,14 +10297,27 @@ vvtfH5aBBqjdUxRmDpyLwGK/SjfpZEvD1M8q7onu55PE25MVqrmhc6WUgdbZ+gOlWao=
 </tsl:DigitalId>
 <tsl:DigitalId><tsl:X509SKI>kpunGqVaomUvmEf5VoybcrUvTM0=</tsl:X509SKI></tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa2</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 <tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified e-Szigno TSA 2014 12</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified e-Szigno TSA 2014 12</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>kpunGqVaomUvmEf5VoybcrUvTM0=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>kpunGqVaomUvmEf5VoybcrUvTM0=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2016-12-20T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
 <tsl:ServiceHistoryInstance>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
@@ -11130,8 +11836,8 @@ zwYlfW4T2kKd8c/BtCjZ9ELjZVHkvvNsG6HXQUxgdb2rBotGL06GFOLelnEOYFAr1CKiyEpFcoI=
 </tsl:X509Certificate>
 </tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2019-10-03T22:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
@@ -11139,6 +11845,21 @@ zwYlfW4T2kKd8c/BtCjZ9ELjZVHkvvNsG6HXQUxgdb2rBotGL06GFOLelnEOYFAr1CKiyEpFcoI=
 <tsl:ServiceSupplyPoint>https://btsa2.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
+<tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified eIDAS e-Szigno TSA 2019 03</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified eIDAS e-Szigno TSA 2019 03</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>oQodghe4I8Zj3PalNgS7iDs4poc=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>oQodghe4I8Zj3PalNgS7iDs4poc=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2019-10-03T22:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
+</tsl:ServiceHistory>
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
@@ -11233,8 +11954,8 @@ l9CVmM3ZDq9ZwY53CSL8KkVX9NyQh+Zc84wKcEy9qAevY7RZQUrIOoWvNs6d2IjAKhwpKRl6bRQ=
 </tsl:X509Certificate>
 </tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2020-07-24T22:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
@@ -11242,6 +11963,21 @@ l9CVmM3ZDq9ZwY53CSL8KkVX9NyQh+Zc84wKcEy9qAevY7RZQUrIOoWvNs6d2IjAKhwpKRl6bRQ=
 <tsl:ServiceSupplyPoint>https://btsa2.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
+<tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified eIDAS e-Szigno TSA 2020 01</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified eIDAS e-Szigno TSA 2020 01</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>6Em8vtUwpa5ctdPL5iY63vd+HK8=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>6Em8vtUwpa5ctdPL5iY63vd+HK8=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2020-07-24T22:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
+</tsl:ServiceHistory>
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
@@ -11392,8 +12128,8 @@ NfVo2yj2q6CC8HlA9g==
 </tsl:X509Certificate>
 </tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2021-01-08T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/withdrawn</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
@@ -11401,6 +12137,21 @@ NfVo2yj2q6CC8HlA9g==
 <tsl:ServiceSupplyPoint>https://btsa2.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
+<tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">Qualified eIDAS e-Szigno TSA 2020 02</tsl:Name>
+<tsl:Name xml:lang="hu">Qualified eIDAS e-Szigno TSA 2020 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>P8vUT8aZPsFwyflzWOsaSHVhvH0=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>P8vUT8aZPsFwyflzWOsaSHVhvH0=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2021-01-08T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
+</tsl:ServiceHistory>
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
@@ -11727,6 +12478,47 @@ VNGd02OvteaIFDhqlaBjAPit6NwVYjzrCrePm0do9q+lGoYcOo2vOKxpnw36I0BCd5gad/SvPx2r
 <tsl:ServiceSupplyPoint>https://btsa2.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://btsa3.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
 <tsl:ServiceSupplyPoint>https://timestamp.e-szigno.hu/tsa-rsa</tsl:ServiceSupplyPoint>
+</tsl:ServiceSupplyPoints>
+</tsl:ServiceInformation>
+</tsl:TSPService>
+<tsl:TSPService>
+<tsl:ServiceInformation>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">e-Szigno TSA CA 2026</tsl:Name>
+<tsl:Name xml:lang="hu">e-Szigno TSA CA 2026</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>vCZpmiQbMBMloRYT8uUHTE9SuQY=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId>
+<tsl:X509Certificate>
+MIIDmTCCAz6gAwIBAgINAUUp7hhFXcbrpa5dCjAKBggqhkjOPQQDAjBxMQswCQYDVQQGEwJIVTER
+MA8GA1UEBwwIQnVkYXBlc3QxFjAUBgNVBAoMDU1pY3Jvc2VjIEx0ZC4xFzAVBgNVBGEMDlZBVEhV
+LTIzNTg0NDk3MR4wHAYDVQQDDBVlLVN6aWdubyBSb290IENBIDIwMTcwHhcNMjYwNjA0MTQwMDAw
+WhcNNDIwODIxMTM1OTU5WjBwMQswCQYDVQQGEwJIVTERMA8GA1UEBwwIQnVkYXBlc3QxFjAUBgNV
+BAoMDU1pY3Jvc2VjIEx0ZC4xFzAVBgNVBGEMDlZBVEhVLTIzNTg0NDk3MR0wGwYDVQQDDBRlLVN6
+aWdubyBUU0EgQ0EgMjAyNjCBmzAQBgcqhkjOPQIBBgUrgQQAIwOBhgAEAD/iJkw7qyHFAFPE1uK2
+Sx5nuUHRkp2j1pckdnT/9gvzxyi0IeJ2l+lbRPpKbJlz+Si5sjIgokobIgwBWjXLUuklAHjwHhLC
+tkl1rrlZCojyaZFyPUfH+UoKe2DArFve0sE8ZxY5InBbvkQAIAGFsSFBIUELptVxfYabMQihscwv
+2+1ho4IBdzCCAXMwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8EBAMCAQYwEwYDVR0lBAwwCgYI
+KwYBBQUHAwgwOwYDVR0gBDQwMjAwBgRVHSAAMCgwJgYIKwYBBQUHAgEWGmh0dHA6Ly9jcC5lLXN6
+aWduby5odS9hY3BzMB0GA1UdDgQWBBS8JmmaJBswEyWhFhPy5QdMT1K5BjAfBgNVHSMEGDAWgBSH
+ERUI0arBeAyxr87GyZDvvzAEwDBBBgNVHR8EOjA4MDagNKAyhjBodHRwOi8vcm9vdGNhMjAxNy1j
+cmwuZS1zemlnbm8uaHUvcm9vdGNhMjAxNy5jcmwwewYIKwYBBQUHAQEEbzBtMC4GCCsGAQUFBzAB
+hiJodHRwOi8vcm9vdGNhMjAxNy1vY3NwLmUtc3ppZ25vLmh1MDsGCCsGAQUFBzAChi9odHRwOi8v
+cm9vdGNhMjAxNy1jYS5lLXN6aWduby5odS9yb290Y2EyMDE3LmNydDAKBggqhkjOPQQDAgNJADBG
+AiEA6Y9V7Fhchc6Rmi4ADexqBbG88NoKIw9YjTwqH8cEA0kCIQDwfkqcaAwbywUXoww6QqA5gM73
+OvKlminZ73ETAV30iQ==
+</tsl:X509Certificate>
+</tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceSupplyPoints>
+<tsl:ServiceSupplyPoint>https://tsa.e-szigno.hu/tsa-ecc</tsl:ServiceSupplyPoint>
+<tsl:ServiceSupplyPoint>https://btsa.e-szigno.hu/tsa-ecc</tsl:ServiceSupplyPoint>
+<tsl:ServiceSupplyPoint>https://tsa2.e-szigno.hu/tsa-ecc</tsl:ServiceSupplyPoint>
+<tsl:ServiceSupplyPoint>https://btsa2.e-szigno.hu/tsa-ecc</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
 </tsl:TSPService>
@@ -12440,12 +13232,27 @@ ctQQMi0nON0A1YqEOfze+rxVZUpJ0QQR84Bwyy8OS58HoZrXmTOAyHgP8WhfAj4X3sJU
 </tsl:X509Certificate>
 </tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2019-10-03T22:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/deprecatedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://e-szigno.hu/hitelesites-szolgaltatas/idobelyeg.html</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
+<tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">CodeSigning e-Szigno TSA 2019 02</tsl:Name>
+<tsl:Name xml:lang="hu">CodeSigning e-Szigno TSA 2019 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>3e0gYXnVv4qEalI90vAnzbGXdVA=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>3e0gYXnVv4qEalI90vAnzbGXdVA=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2019-10-03T22:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
+</tsl:ServiceHistory>
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
@@ -12490,12 +13297,27 @@ YkSdqFCZH8EqOTw5NS5fYVkmUsL4VaXsCLwLWoxJDlzBJSwt+7swqvCgA/s7Be9ioQvu
 </tsl:X509Certificate>
 </tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2020-07-24T22:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/deprecatedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://e-szigno.hu/hitelesites-szolgaltatas/idobelyeg.html</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
+<tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">CodeSigning e-Szigno TSA 2020 01</tsl:Name>
+<tsl:Name xml:lang="hu">CodeSigning e-Szigno TSA 2020 01</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>TxUJ3CHKZRF65yzx4tv4hBPqG78=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>TxUJ3CHKZRF65yzx4tv4hBPqG78=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2020-07-24T22:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
+</tsl:ServiceHistory>
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
@@ -12543,12 +13365,27 @@ bzGBbRImXkM=
 </tsl:X509Certificate>
 </tsl:DigitalId>
 </tsl:ServiceDigitalIdentity>
-<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
-<tsl:StatusStartingTime>2021-01-08T23:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/deprecatedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
 <tsl:ServiceSupplyPoints>
 <tsl:ServiceSupplyPoint>https://e-szigno.hu/hitelesites-szolgaltatas/idobelyeg.html</tsl:ServiceSupplyPoint>
 </tsl:ServiceSupplyPoints>
 </tsl:ServiceInformation>
+<tsl:ServiceHistory>
+<tsl:ServiceHistoryInstance>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">CodeSigning e-Szigno TSA 2020 02</tsl:Name>
+<tsl:Name xml:lang="hu">CodeSigning e-Szigno TSA 2020 02</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>3SBT9fxuZZ+NdyWFbyqNT2UVp3Y=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId><tsl:X509SKI>3SBT9fxuZZ+NdyWFbyqNT2UVp3Y=</tsl:X509SKI></tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/recognisedatnationallevel</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2021-01-08T23:00:00Z</tsl:StatusStartingTime>
+</tsl:ServiceHistoryInstance>
+</tsl:ServiceHistory>
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
@@ -22183,6 +23020,98 @@ ikg=
 </tsl:TSPService>
 <tsl:TSPService>
 <tsl:ServiceInformation>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">NETLOCK Trust Qualified TSA ECC CA 2026</tsl:Name>
+<tsl:Name xml:lang="hu">NETLOCK Trust Qualified TSA ECC CA 2026</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>Smfoub+0Tb+yx/DsQYsyi+IfxO4=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId>
+<tsl:X509Certificate>
+MIIDkDCCAxWgAwIBAgIOaFk2BgAWZfxjfJnSOw4wCgYIKoZIzj0EAwMwcjELMAkGA1UEBhMCSFUx
+ETAPBgNVBAcMCEJ1ZGFwZXN0MRUwEwYDVQQKDAxORVRMT0NLIEtmdC4xIDAeBgNVBAMMF05FVExP
+Q0sgVFNBIEVDQyBDQSAyMDI1MRcwFQYDVQRhDA5WQVRIVS0xMjIwMTUyMTAeFw0yNjA5MjgxMjUy
+NDVaFw0zNzEyMjExMjUyNDVaMIGCMQswCQYDVQQGEwJIVTERMA8GA1UEBwwIQnVkYXBlc3QxFTAT
+BgNVBAoMDE5FVExPQ0sgS2Z0LjEwMC4GA1UEAwwnTkVUTE9DSyBUcnVzdCBRdWFsaWZpZWQgVFNB
+IEVDQyBDQSAyMDI2MRcwFQYDVQRhDA5WQVRIVS0xMjIwMTUyMTB2MBAGByqGSM49AgEGBSuBBAAi
+A2IABMzs7e67/IPeqUQqU+E1y63uDMY+3xsRTFIWkm7rnUmOzsM8DGToLFEKEJQ+6fBcdck37VLz
+H2r4gJD+2Z6FI+3EHN9zd/wj9X+sD3THgqBDacy8S11rHsPvniOUXnBkNqOCAV8wggFbMA8GA1Ud
+EwEB/wQFMAMBAf8wDgYDVR0PAQH/BAQDAgEGMBMGA1UdJQQMMAoGCCsGAQUFBwMIMB8GA1UdIwQY
+MBaAFOpbcgE59E5Q7UhVYMfYMupHfro0MB0GA1UdDgQWBBRKZ+i5v7RNv7LH8OxBizKL4h/E7jBF
+BgNVHR8EPjA8MDqgOKA2hjRodHRwOi8vY3JsLmVjYy5uZXRsb2NrLmh1L2luZGV4LmNnaT9jcmw9
+dHNhZWNjY2EyMDI1MIGIBggrBgEFBQcBAQR8MHowNwYIKwYBBQUHMAGGK2h0dHA6Ly9vY3NwLmVj
+Yy5uZXRsb2NrLmh1L3RzYWVjY2NhMjAyNS5jZ2kwPwYIKwYBBQUHMAKGM2h0dHA6Ly9haWEuZWNj
+Lm5ldGxvY2suaHUvaW5kZXguY2dpP2NhPXRzYWVjY2NhMjAyNTARBgNVHSAECjAIMAYGBFUdIAAw
+CgYIKoZIzj0EAwMDaQAwZgIxAK2/z8O9dkmUSpaUz+IXYOCaJKrYsefcFPepk8crkaOxI691lSN/
+zc47XkjJBqUWQwIxAP3xdJ3GZIMy2kOno+8iuAE0XcuQmeiyERnIm719qILcaqu8aro7ZQopbQTF
+OiJ3LA==
+</tsl:X509Certificate>
+</tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceSupplyPoints>
+<tsl:ServiceSupplyPoint>http://ts.ecc.netlock.hu/timestampm.cgi</tsl:ServiceSupplyPoint>
+<tsl:ServiceSupplyPoint>https://ts.ecc.netlock.hu/timestampm.cgi</tsl:ServiceSupplyPoint>
+</tsl:ServiceSupplyPoints>
+</tsl:ServiceInformation>
+</tsl:TSPService>
+<tsl:TSPService>
+<tsl:ServiceInformation>
+<tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/TSA/QTST</tsl:ServiceTypeIdentifier>
+<tsl:ServiceName>
+<tsl:Name xml:lang="en">NETLOCK Trust Qualified TSA RSA 4096 CA 2026</tsl:Name>
+<tsl:Name xml:lang="hu">NETLOCK Trust Qualified TSA RSA 4096 CA 2026</tsl:Name>
+</tsl:ServiceName>
+<tsl:ServiceDigitalIdentity>
+<tsl:DigitalId><tsl:X509SKI>ddgh1rRHxYJ/S2vc3SyBArExEGY=</tsl:X509SKI></tsl:DigitalId>
+<tsl:DigitalId>
+<tsl:X509Certificate>
+MIIG1jCCBL6gAwIBAgIOZRp8QgAyqvgX7DyMewkwDQYJKoZIhvcNAQELBQAwbjELMAkGA1UEBhMC
+SFUxETAPBgNVBAcMCEJ1ZGFwZXN0MRUwEwYDVQQKDAxORVRMT0NLIEtmdC4xHDAaBgNVBAMME05F
+VExPQ0sgUlNBIDQwOTYgQ0ExFzAVBgNVBGEMDlZBVEhVLTEyMjAxNTIxMB4XDTI2MDkyODEyNDk1
+NloXDTM3MTIyMTEyNDk1NlowgYcxCzAJBgNVBAYTAkhVMREwDwYDVQQHDAhCdWRhcGVzdDEVMBMG
+A1UECgwMTkVUTE9DSyBLZnQuMTUwMwYDVQQDDCxORVRMT0NLIFRydXN0IFF1YWxpZmllZCBUU0Eg
+UlNBIDQwOTYgQ0EgMjAyNjEXMBUGA1UEYQwOVkFUSFUtMTIyMDE1MjEwggIiMA0GCSqGSIb3DQEB
+AQUAA4ICDwAwggIKAoICAQC5MhN8hUxTUKP7ARQ9yTrdERwI0c/pzWyJH9USFhz/LbV2oAz7PvkP
+8VwBbN6wztokfzBy4WGnr9Oq5lsv9ve3NSmAVAiNCWC43xrVVxhJKo1b++GUw8QV1R6FGSRN6kmb
+sNUVFBEX1qOoSfmLgGjpy4GmydjT+xZIziSU4x9FplV5Z83lXtRwqfpaQrIRe7ru0AzYl7u29EoQ
+lACbnW3uyNPwLa5CJ95CBiBMHtegMrpMLnfmFSwmljadmPOdboIr96Rpyvk3fEraMdIXtm5LNcv/
+30RdlpwVJpGhNpyHF4G3O6KqZ2MRXZ0oda5eHxt4DKi6xpOAedOt0GFXQWnDMevXHiCuDg40DS6f
+4voJkJ7rqoqSWdLk4WQYM8sAL86wSMTqDXp2fPt1Fc3hpnosnSWSmrxR0z0EnnZvwLgMwpkzRZqs
+VIjkKseoIURqbxQYtmg6HKESuFtNApXIGrzhJiAqLqr0n9efBGP9loyYaVBs0Yi76gVjMtTfnqGz
+vdSlrjtz0dGaECYlxmqwgy6jdkmjWYcwVlxw6ZTKwz0apAM+xIIMSnpZjrNGPwvRA8PeWONU+bok
+EUpzPxOruSaoOKGCAIETK7tzw3nNSy5xV3FE9KhllFTWPG0Hnuipa4WW8DLAAxI6+30Tnsa3JDx+
+axyiUQNHDmwgMnwkXUosmwIDAQABo4IBVjCCAVIwDwYDVR0TAQH/BAUwAwEB/zAOBgNVHQ8BAf8E
+BAMCAQYwEwYDVR0lBAwwCgYIKwYBBQUHAwgwHwYDVR0jBBgwFoAUqmNiSCvTOiXTBaP6SEa1J5fy
+OW0wHQYDVR0OBBYEFHXYIda0R8WCf0tr3N0sgQKxMRBmMEIGA1UdHwQ7MDkwN6A1oDOGMWh0dHA6
+Ly9jcmwucnNhLm5ldGxvY2suaHUvaW5kZXguY2dpP2NybD1yc2E0MDk2Y2EwgYIGCCsGAQUFBwEB
+BHYwdDA0BggrBgEFBQcwAYYoaHR0cDovL29jc3AucnNhLm5ldGxvY2suaHUvcnNhNDA5NmNhLmNn
+aTA8BggrBgEFBQcwAoYwaHR0cDovL2FpYS5yc2EubmV0bG9jay5odS9pbmRleC5jZ2k/Y2E9cnNh
+NDA5NmNhMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsFAAOCAgEAjr3Btz9P2fq68TBK
+U9Y0GeOF7KZddUA/XdDFqggI8pVjlzmU36AGZyINwaLp6a5l9kzhcQbRVdKuHSqmElAeBdRYsQEV
+3SYwDjDgA5jbIprimKSzgGahEtsJl+f7ZBEsiCTPaYLAUxMP4CTMRj0ckQe1nbCQZc5dYq9Hgi6K
+dvC5Wn+66vfNal5jWlaNT9vwqeo90TZ5XZo2Lg77zIdbqinIMoI4gyWCj5yxVdGphL/AAmG0TwoI
+2ZTeymDfb9pFDobVgilYgbevJBju8be1bVlmCmmOuDbQ1+f/NjVXiO23lYTthGSbyUG3exvpmGNX
+vfTJo4y/BxXE9Ij+Ihgk02rOuXouPBlbf/zlt+y57ywMGTIw9aI20OUnUZyAQqexPJPmpxDq6e35
+mzBufyDpxr37H7+pve1fzWu3o8KaPDjIN0iGIHOXkvfGZovKoIoO9OuG7UiFUgs24jIov4a8Ilhd
+5TJ+ZaMgvFHFqmgn8hK4gKXX0eI8IwjSRF5ndhYXh+EJLuathGO9OCCIZMpnhlQp4BYNatngjLVN
+S3AThcvaylHb2hWg8CFgwBsXYP/J9VrsbaNsXStEASSAvSsh1tkPgQMlqlxVUm/PJDqF/coLGPRc
+ti65WQXP5D1ATgRi9LWCerJd2sYxonmSv8HSVDyqVuOHunW1iPSX6/Qt6kU=
+</tsl:X509Certificate>
+</tsl:DigitalId>
+</tsl:ServiceDigitalIdentity>
+<tsl:ServiceStatus>http://uri.etsi.org/TrstSvc/TrustedList/Svcstatus/granted</tsl:ServiceStatus>
+<tsl:StatusStartingTime>2026-12-16T12:00:00Z</tsl:StatusStartingTime>
+<tsl:ServiceSupplyPoints>
+<tsl:ServiceSupplyPoint>http://ts4k.rsa.netlock.hu/timestampm.cgi</tsl:ServiceSupplyPoint>
+<tsl:ServiceSupplyPoint>https://ts4k.rsa.netlock.hu/timestampm.cgi</tsl:ServiceSupplyPoint>
+</tsl:ServiceSupplyPoints>
+</tsl:ServiceInformation>
+</tsl:TSPService>
+<tsl:TSPService>
+<tsl:ServiceInformation>
 <tsl:ServiceTypeIdentifier>http://uri.etsi.org/TrstSvc/Svctype/Archiv</tsl:ServiceTypeIdentifier>
 <tsl:ServiceName>
 <tsl:Name xml:lang="en">Netlock Kft. Minősített Archiválás SHA256 (*)</tsl:Name>
@@ -25088,19 +26017,19 @@ IEdTfwIhAO3pt0pu4afA5OxDEzGEyZFjKnPhxq8mfA3BuUX47JWk
 <ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"></ds:Transform>
 </ds:Transforms>
 <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></ds:DigestMethod>
-<ds:DigestValue>woM4YHVP8maJUJaI4jTzUlVpyQBeAnAupiREhUhdKfs=</ds:DigestValue>
+<ds:DigestValue>BDMse/MSCWjBrtAmCDPRBVEct1zj2tZSy4O6uMHtFJE=</ds:DigestValue>
 </ds:Reference>
 <ds:Reference Id="Signature-1__Reference-2" Type="http://uri.etsi.org/01903#SignedProperties" URI="#Signature-1__SignedProperties-1">
 <ds:Transforms>
 <ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"></ds:Transform>
 </ds:Transforms>
 <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></ds:DigestMethod>
-<ds:DigestValue>q9nRLZnTF7n5v5MJtFJo8HAEYXidTAauLpX9JeVoZ1k=</ds:DigestValue>
+<ds:DigestValue>dHBCuQrk38YWVC7tcN1FIQDmGDcravVMlRRS90PhZiM=</ds:DigestValue>
 </ds:Reference>
 </ds:SignedInfo>
 <ds:SignatureValue Id="Signature-1__SignatureValue-1">
-MJpBdJlvW1uXqXmCJ54ica6K+us+p8kqxc9YERp2lul/l24ogloq5PfMmwBnls6LeQfkSyyxdIYr
-91EQWr7EBQ==
+3neyr+K4Sf1HpNh6BFIFhN0E/kpJPV1p68N0NvPi3c16O71MleXQpeuoaRt9fM9p4iHc51lW5oiF
+eevu56IkXQ==
 </ds:SignatureValue>
 <ds:KeyInfo Id="Signature-1__KeyInfo-1">
 <ds:X509Data>
@@ -25126,7 +26055,7 @@ dXrLNT+qlvL+3TNPt5oNBwHSsxo=
 <xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="Signature-1__QualifyingProperties-1" Target="#Signature-1">
 <xades:SignedProperties Id="Signature-1__SignedProperties-1">
 <xades:SignedSignatureProperties>
-<xades:SigningTime>2026-10-19T09:56:08Z</xades:SigningTime>
+<xades:SigningTime>2026-12-16T11:44:40Z</xades:SigningTime>
 <xades:SigningCertificateV2>
 <xades:Cert>
 <xades:CertDigest>
